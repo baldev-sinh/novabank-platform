@@ -10,7 +10,7 @@
 ARG APP=customer
 
 # --- 1. Build ----------------------------------------------------------------------------------
-FROM node:26.13.1-alpine3.24 AS build
+FROM node:26.14.0-alpine3.24 AS build
 ARG APP
 WORKDIR /app
 # Dependencies first: this layer is reused until package*.json change.
