@@ -189,7 +189,7 @@ services:
 
   # Catches all outgoing email locally (nothing is delivered). Web UI: http://localhost:8025
   mailpit:
-    image: axllent/mailpit:v1.34.0
+    image: axllent/mailpit:v1.34.1
     ports:
       - "127.0.0.1:${MAILPIT_SMTP_PORT:-1025}:1025"
       - "127.0.0.1:${MAILPIT_UI_PORT:-8025}:8025"
@@ -448,7 +448,7 @@ services:
 
   # Groups and routes alerts; locally they are emailed to Mailpit. UI: http://localhost:9093
   alertmanager:
-    image: prom/alertmanager:v0.35.0
+    image: prom/alertmanager:v0.35.1
     profiles: ["apps"]
     volumes:
       - ./ops/alertmanager/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
@@ -465,7 +465,7 @@ services:
 
   # Dashboards provisioned read-only from ops/grafana (7.7). UI: http://localhost:3000 (admin)
   grafana:
-    image: grafana/grafana:13.3.1
+    image: grafana/grafana:13.3.2
     profiles: ["apps"]
     environment:
       GF_SECURITY_ADMIN_USER: admin
