@@ -36,23 +36,23 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
     <!-- Framework BOM: also manages Lombok, Flyway, Hibernate, Jackson, Testcontainers, Mockito -->
-    <spring-boot.version>4.2.0</spring-boot.version>
+    <spring-boot.version>4.2.1</spring-boot.version>
 
     <!-- Libraries NOT managed by the Spring Boot BOM -->
-    <springdoc.version>3.2.1</springdoc.version>
+    <springdoc.version>3.3.0</springdoc.version>
     <!-- https://bucket4j.com/8.22.0/toc.html (verified on Maven Central 2026-11-17) -->
-    <bucket4j.version>8.22.0</bucket4j.version>
+    <bucket4j.version>8.23.0</bucket4j.version>
     <!-- https://resilience4j.readme.io/ (2.4.0 verified on Maven Central 2026-11-23) -->
     <resilience4j.version>2.4.0</resilience4j.version>
 
     <!-- Build plugins -->
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
-    <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
+    <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
     <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <spotless-maven-plugin.version>3.11.0</spotless-maven-plugin.version>
+    <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <google-java-format.version>2.0.0</google-java-format.version>
 
     <!-- Coverage floors for `jacoco:check` (unit + integration tests), set just below the
